@@ -1,0 +1,30 @@
+# Variables de entorno y claves privadas de API
+.env
+*.key
+secrets.json
+
+# Entornos virtuales de Python y archivos compilados
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Dependencias de Node.js (si usas JavaScript/TypeScript)
+node_modules/
+
+# Archivos de RStudio (si usas R)
+.Rhistory
+.RData
+.Rproj.user/
+
+# Datasets pesados (descomenta si tus CSV/Excel pesan más de 50-100 MB)
+# *.csv
+# *.xlsx
+# *.parquet
+# *.db
+# *.sqlite
+
+# Archivos ocultos del sistema operativo
+.DS_Store
+Thumbs.db
